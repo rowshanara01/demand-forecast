@@ -37,7 +37,7 @@ The model only forecasts up to 7 days ahead (because lags start at 7). For a lon
 
 1. Try LightGBM / XGBoost.
 2. Cold-start forecasting for new products with no history.
-3. Replace the holiday list with real data.
+3. Replace the holiday list with real data process.
 4. Hierarchical forecasting: make the sum of all shops reconcile with the individual shop forecasts.
 5. Monitor forecast error (compare against actuals as they arrive) and alert when error rises.
 6. Build a stock reorder-point calculator: derive safety stock from the forecast and its interval.
