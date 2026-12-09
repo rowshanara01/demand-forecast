@@ -21,7 +21,7 @@ POST /forecast {"shop_id": 1, "product_id": 3, "promo": [0,0,1,1,0,0,0]}   # wha
 
 #### What Companies Use in Practice (and This Project Includes) ####
 
-- **Never use a random split on time series.** Split by time and use an expanding-window backtest.
+- **** Never use a random split on time series.** Split by time and use an expanding-window backtest.
 - **Baselines first** (seasonal naive, moving average) to check whether the ML model actually beats them.
 - **Leakage-safe features:** lags start from 7 days back, and this is proven by a test (`tests/test_forecast.py`).
 - **Calendar features:** Eid, public holidays, and pre-Eid shopping rush.
