@@ -27,7 +27,7 @@ POST /forecast {"shop_id": 1, "product_id": 3, "promo": [0,0,1,1,0,0,0]}   # wha
 - **** Calendar features:** Eid, public holidays, and pre-Eid shopping rush.
 - **** Poisson loss**, since sales are a count, and **WAPE** as the metric.
 - **** Prediction intervals** (10%-90% quantile regression) with a coverage check.
-- **What-if forecasts:** see how the forecast changes when you supply a promo plan.
+- **** What-if forecasts:** see how the forecast changes when you supply a promo plan.
 
 #### Limitations ####
 
